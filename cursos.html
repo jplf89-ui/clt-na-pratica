@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cursos do Dr. Rafael Nassif | CLT na Prática</title>
+<meta name="description" content="Fim da escala 6x1: o curso do Dr. Rafael Nassif sobre a nova jornada de trabalho (EC 141) e o CLT na Prática para Empresas.">
+<meta name="theme-color" content="#0a0f18">
+<meta property="og:title" content="Fim da escala 6×1 — curso com o Dr. Rafael Nassif">
+<meta property="og:description" content="A nova jornada de trabalho na prática: transição, folgas, DSR, hora extra e normas coletivas.">
+<meta property="og:image" content="images/img-herobanner.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO — edite só aqui
+   ============================================================ */
+window.CONFIG = {
+  // Checkout do curso "Fim da escala 6x1" (Hotmart). COLE O LINK ENTRE AS ASPAS:
+  escala: "",
+  // Página do curso CLT na Prática para Empresas (página inicial do site)
+  empresas: "/",
+  // Guia gratuito
+  guia: "/guia5x2",
+  // Data em que as novas regras passam a valer (horário de Brasília)
+  prazo: "2026-12-16T00:00:00-03:00"
+};
+document.documentElement.classList.add("js");
+</script>
+
+<style>
+:root {
+  --ink: #0a0f18;
+  --ink-2: #111926;
+  --ink-3: #1a2535;
+  --gold: #b8943a;
+  --gold-lt: #d4ab52;
+  --gold-soft: rgba(184,148,58,.14);
+  --cream: #f0ead8;
+  --muted: #8b9ab0;
+  --line: rgba(184,148,58,.2);
+  --red: #d9534a;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --body: "Outfit", system-ui, sans-serif;
+  --gutter: max(20px, env(safe-area-inset-left, 0px));
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--body);
+  background: var(--ink);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+  overflow-x: hidden;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+.wrap {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+
+/* reveal (só esconde quando o JS está ativo) */
+.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+
+/* ---------- barra de urgência ---------- */
+.bar {
+  background: linear-gradient(90deg, #7a1f19, #a3302a, #7a1f19);
+  color: #fff;
+  text-align: center;
+  padding: 10px 16px;
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+.bar strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* ---------- topo ---------- */
+.top { padding: 22px 0; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { font-family: var(--display); font-size: 1.25rem; font-weight: 600; letter-spacing: .02em; text-decoration: none; }
+.brand span { color: var(--gold-lt); }
+.top-link { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+.top-link:hover { color: var(--gold-lt); }
+
+/* ---------- hero ---------- */
+.hero { padding: 36px 0 72px; position: relative; }
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 60% at 80% 30%, rgba(184,148,58,.12), transparent 70%);
+  pointer-events: none;
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; position: relative; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: .7rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold-lt);
+  border: 1px solid var(--line); background: var(--gold-soft);
+  padding: 7px 14px; border-radius: 2px; margin-bottom: 26px;
+}
+.eyebrow i { width: 6px; height: 6px; border-radius: 50%; background: var(--gold-lt); animation: pulse 2s infinite; }
+@keyframes pulse { 50% { opacity: .35; transform: scale(1.5); } }
+h1 {
+  font-family: var(--display);
+  font-size: clamp(2.5rem, 6.4vw, 4.4rem);
+  font-weight: 700; line-height: 1.04;
+  text-wrap: balance;
+  margin-bottom: 22px;
+}
+h1 em { font-style: italic; color: var(--gold-lt); font-weight: 600; }
+.lead { font-size: 1.02rem; font-weight: 300; color: rgba(240,234,216,.72); max-width: 520px; margin-bottom: 32px; }
+.lead strong { color: var(--cream); font-weight: 500; }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font-family: var(--body); font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  text-decoration: none; padding: 17px 30px; border-radius: 2px;
+  transition: transform .2s, box-shadow .2s, background .2s, border-color .2s, color .2s;
+  cursor: pointer; border: 1px solid transparent;
+}
+.btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+.btn-gold { background: var(--gold); color: #0a0f18; }
+.btn-gold:hover { background: var(--gold-lt); transform: translateY(-2px); box-shadow: 0 12px 30px rgba(184,148,58,.3); }
+.btn-ghost { border-color: var(--line); color: var(--cream); }
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold-lt); background: var(--gold-soft); }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 3px; }
+
+.creds { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--line); }
+.creds span { font-size: .76rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.creds span::before { content: ""; width: 4px; height: 4px; background: var(--gold); border-radius: 50%; }
+
+.portrait { position: relative; max-width: 460px; margin-left: auto; width: 100%; }
+.portrait::before {
+  content: ""; position: absolute; inset: 22px -14px -14px 22px;
+  border: 1px solid var(--line); border-radius: 3px; z-index: 0;
+}
+.portrait img {
+  position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 28%;
+  border-radius: 3px; border: 1px solid var(--line);
+}
+.portrait-tag {
+  position: absolute; z-index: 2; left: -18px; bottom: 28px;
+  background: var(--ink); border: 1px solid var(--gold); padding: 14px 18px; border-radius: 2px;
+  box-shadow: 0 14px 34px rgba(0,0,0,.5);
+}
+.portrait-tag small { display: block; font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-lt); }
+.portrait-tag b { font-family: var(--display); font-size: 1.35rem; font-weight: 600; line-height: 1.1; display: block; margin-top: 3px; }
+
+/* ---------- seções ---------- */
+section { padding: 76px 0; }
+.sec-label { font-size: .7rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 14px; }
+h2 {
+  font-family: var(--display); font-size: clamp(1.9rem, 4.2vw, 3rem);
+  font-weight: 700; line-height: 1.1; text-wrap: balance; margin-bottom: 16px;
+}
+h2 em { font-style: italic; color: var(--gold-lt); font-weight: 600; }
+.sec-lead { font-size: .98rem; font-weight: 300; color: rgba(240,234,216,.66); max-width: 600px; margin-bottom: 44px; }
+.alt { background: var(--ink-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+/* ---------- vídeo ---------- */
+.video-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: center; }
+.phone {
+  width: 100%; max-width: 340px; aspect-ratio: 9/16; margin: 0 auto; position: relative;
+  border: 1px solid var(--gold); border-radius: 22px; overflow: hidden; background: #000;
+  box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 8px var(--ink-3);
+}
+.phone video, .phone .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.phone .ph { display: none; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; background: linear-gradient(rgba(10,15,24,.72), rgba(10,15,24,.9)), url("images/img-herobanner.png") center/cover; }
+.phone.no-video video { display: none; }
+.phone.no-video .ph { display: flex; }
+.ph .play { width: 62px; height: 62px; border-radius: 50%; border: 1px solid var(--gold); display: grid; place-items: center; }
+.ph .play svg { width: 22px; margin-left: 3px; fill: var(--gold-lt); }
+.ph p { font-size: .82rem; color: var(--muted); }
+.points { list-style: none; display: grid; gap: 14px; margin: 26px 0 34px; }
+.points li { display: flex; gap: 14px; font-size: .95rem; color: rgba(240,234,216,.8); }
+.points li::before { content: ""; flex: 0 0 18px; height: 18px; margin-top: 4px; border: 1px solid var(--gold); border-radius: 50%; background: radial-gradient(circle, var(--gold-lt) 0 3px, transparent 4px); }
+
+/* ---------- cursos ---------- */
+.courses { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: stretch; }
+.card {
+  background: var(--ink-2); border: 1px solid var(--line); border-radius: 3px;
+  padding: 36px 34px; display: flex; flex-direction: column; position: relative; overflow: hidden;
+}
+.card.feat { border-color: var(--gold); background: linear-gradient(160deg, #15202f, var(--ink-2) 60%); }
+.card.feat::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--gold-lt), transparent); }
+.badge {
+  align-self: flex-start; font-size: .64rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+  padding: 5px 11px; border-radius: 2px; margin-bottom: 20px;
+}
+.badge.new { background: var(--gold); color: #0a0f18; }
+.badge.base { border: 1px solid var(--line); color: var(--muted); }
+.card h3 { font-family: var(--display); font-size: 2rem; font-weight: 700; line-height: 1.1; margin-bottom: 8px; }
+.card .for { font-size: .8rem; color: var(--gold-lt); letter-spacing: .04em; margin-bottom: 18px; }
+.card p.desc { font-size: .92rem; font-weight: 300; color: rgba(240,234,216,.7); margin-bottom: 22px; }
+.card ul { list-style: none; display: grid; gap: 10px; margin-bottom: 30px; }
+.card li { font-size: .88rem; color: rgba(240,234,216,.82); display: flex; gap: 12px; }
+.card li::before { content: ""; width: 5px; height: 5px; background: var(--gold); border-radius: 50%; margin-top: .6em; flex: 0 0 5px; }
+.card .btn { margin-top: auto; width: 100%; }
+
+.free-row {
+  margin-top: 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  border: 1px dashed var(--line); border-radius: 3px; padding: 22px 28px;
+}
+.free-row b { font-family: var(--display); font-size: 1.3rem; font-weight: 600; display: block; }
+.free-row span { font-size: .84rem; color: var(--muted); }
+.free-row a { font-size: .76rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-lt); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 3px; white-space: nowrap; }
+
+/* ---------- conteúdo ---------- */
+.topics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+.topic { background: var(--ink-2); padding: 26px 28px; transition: background .2s; }
+.topic:hover { background: var(--ink-3); }
+.topic h4 { font-family: var(--display); font-size: 1.3rem; font-weight: 600; line-height: 1.2; margin-bottom: 6px; color: var(--cream); }
+.topic p { font-size: .84rem; color: var(--muted); font-weight: 300; }
+
+/* ---------- para quem ---------- */
+.who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.who div { border-top: 2px solid var(--gold); background: var(--ink-2); padding: 26px 24px 30px; }
+.who h4 { font-family: var(--display); font-size: 1.4rem; font-weight: 600; line-height: 1.15; margin-bottom: 10px; }
+.who p { font-size: .86rem; color: rgba(240,234,216,.66); font-weight: 300; }
+
+/* ---------- professor ---------- */
+.bio { display: grid; grid-template-columns: 380px 1fr; gap: 60px; align-items: center; }
+.bio img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; border: 1px solid var(--line); }
+.bio p { font-size: .98rem; font-weight: 300; color: rgba(240,234,216,.72); margin-bottom: 16px; max-width: 540px; }
+.bio p strong { color: var(--cream); font-weight: 500; }
+
+/* ---------- CTA final ---------- */
+.final { text-align: center; }
+.final-box { border: 1px solid var(--gold); border-radius: 3px; padding: 64px 28px; background: linear-gradient(160deg, #15202f, var(--ink-2)); position: relative; overflow: hidden; }
+.final-box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--gold-lt), transparent); }
+.final h2 { max-width: 680px; margin-left: auto; margin-right: auto; }
+.final .sec-lead { margin-left: auto; margin-right: auto; margin-bottom: 30px; }
+.count { display: flex; justify-content: center; gap: 12px; margin-bottom: 34px; }
+.count div { min-width: 74px; border: 1px solid var(--line); background: var(--ink); padding: 12px 8px; border-radius: 2px; }
+.count b { display: block; font-family: var(--display); font-size: 2.2rem; line-height: 1; font-variant-numeric: tabular-nums; color: var(--gold-lt); }
+.count small { font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+
+footer { padding: 34px 0 40px; text-align: center; font-size: .72rem; color: var(--muted); border-top: 1px solid var(--line); line-height: 1.8; }
+footer a { color: var(--gold-lt); text-decoration: none; }
+
+/* barra fixa no celular */
+.sticky {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background: rgba(10,15,24,.94); backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+  transform: translateY(110%); transition: transform .3s ease; display: none;
+}
+.sticky.on { transform: none; }
+.sticky .btn { width: 100%; padding: 15px 20px; }
+
+/* ---------- responsivo ---------- */
+@media (max-width: 900px) {
+  section { padding: 56px 0; }
+  .hero { padding: 20px 0 52px; }
+  .hero-grid, .video-grid, .bio { grid-template-columns: 1fr; gap: 44px; }
+  .portrait { margin: 0 auto; max-width: 480px; order: -1; }
+  .portrait img { aspect-ratio: 16/11; object-position: 50% 22%; }
+  .portrait::before { inset: 16px -8px -8px 16px; }
+  .portrait-tag { left: 12px; bottom: 18px; }
+  .courses { grid-template-columns: 1fr; }
+  .topics { grid-template-columns: 1fr; }
+  .who { grid-template-columns: 1fr; }
+  .card { padding: 30px 24px; }
+  .bio img { max-width: 360px; margin: 0 auto; }
+  .sticky { display: block; }
+  body { padding-bottom: 84px; }
+  .cta-row .btn { flex: 1 1 100%; }
+}
+@media (max-width: 420px) {
+  .count { gap: 8px; }
+  .count div { min-width: 0; flex: 1; }
+  .free-row { padding: 20px; }
+  .top-link { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="bar" id="bar">
+  Novas regras da jornada valem a partir de <strong>16/12</strong> · <span id="barTxt">faltam <strong id="barCount">--</strong></span>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">CLT na Prática <span>·</span> Dr. Rafael Nassif</a>
+    <a class="top-link" href="#cursos">Os dois cursos</a>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><i></i>Novo curso · EC nº 141</p>
+      <h1>Fim da escala 6×1: <em>domine a nova jornada</em> de trabalho.</h1>
+      <p class="lead">
+        Videoaulas do <strong>Dr. Rafael Nassif</strong> sobre a nova jornada: transição, folgas, DSR, hora extra e normas coletivas. Direto ao ponto, para quem atua <strong>pelo empregado, pela empresa</strong> ou toma decisões dentro dela.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-gold" id="heroCta" data-go="escala" href="#cursos">
+          Quero o curso
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#conteudo">Ver o conteúdo</a>
+      </div>
+      <div class="creds">
+        <span>Advogado trabalhista</span>
+        <span>Professor de Direito do Trabalho</span>
+        <span>Mestre em Direito</span>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <img src="images/img-herobanner.png" alt="Dr. Rafael Carmezim Nassif" width="1080" height="1080">
+      <div class="portrait-tag"><small>Curso com</small><b>Rafael Nassif</b></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= VÍDEO ================= -->
+<section class="alt" id="video">
+  <div class="wrap video-grid">
+    <div class="phone reveal" id="phone">
+      <video controls playsinline preload="metadata" poster="images/img-herobanner.png">
+        <source src="videos/fim-da-escala-6x1.mp4" type="video/mp4">
+      </video>
+      <div class="ph">
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <p>Vídeo de apresentação</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="sec-label">Assista antes de decidir</p>
+      <h2>A conta que muda a escala <em>da sua empresa</em> ou do seu cliente.</h2>
+      <ul class="points">
+        <li>Em 16/12/2026 a jornada cai para 42h e as duas folgas semanais passam a valer.</li>
+        <li>Folgas podem ser compensadas entre semanas, mas só com previsão em acordo ou convenção coletiva.</li>
+        <li>Mensalista, horista e comissionista sentem a mudança de formas diferentes.</li>
+      </ul>
+      <a class="btn btn-gold" data-go="escala" href="#cursos">Quero o curso completo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OS DOIS CURSOS ================= -->
+<section id="cursos">
+  <div class="wrap">
+    <p class="sec-label reveal">Escolha por onde começar</p>
+    <h2 class="reveal">Dois cursos, <em>um mesmo professor.</em></h2>
+    <p class="sec-lead reveal">Um para dominar a nova jornada agora. Outro para ter a legislação trabalhista aplicada ao dia a dia da empresa.</p>
+
+    <div class="courses">
+      <article class="card feat reveal">
+        <span class="badge new">Novo</span>
+        <h3>Fim da escala 6×1</h3>
+        <p class="for">Advogados, consultores, RH e gestores</p>
+        <p class="desc">A nova jornada explicada passo a passo a partir da EC nº 141, com simulações de cálculo para você aplicar na folha, na petição ou na negociação.</p>
+        <ul>
+          <li>Cronograma da transição: 42h e depois 40h</li>
+          <li>Duas folgas semanais e compensação entre semanas</li>
+          <li>Impacto no DSR, hora extra e comissão</li>
+          <li>12×36, normas coletivas e superempregado</li>
+        </ul>
+        <a class="btn btn-gold" data-go="escala" href="#cursos">
+          Quero o curso Fim da escala 6×1
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <article class="card reveal">
+        <span class="badge base">Formação completa</span>
+        <h3>CLT na Prática para Empresas</h3>
+        <p class="for">Empresários, gestores e advogados</p>
+        <p class="desc">A formação para quem precisa dominar a legislação trabalhista na prática: menos teoria, mais aplicação no dia a dia da empresa.</p>
+        <ul>
+          <li>Videoaulas com o Dr. Rafael Nassif</li>
+          <li>Área de membros exclusiva</li>
+          <li>Certificado de conclusão</li>
+        </ul>
+        <a class="btn btn-ghost" data-go="empresas" href="/">Conhecer o curso</a>
+      </article>
+    </div>
+
+    <div class="free-row reveal">
+      <div>
+        <b>Guia gratuito da nova jornada</b>
+        <span>5 páginas com cronograma, DSR e checklist de adequação.</span>
+      </div>
+      <a data-go="guia" href="/guia5x2">Baixar o guia</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTEÚDO ================= -->
+<section class="alt" id="conteudo">
+  <div class="wrap">
+    <p class="sec-label reveal">O que você vai aprender</p>
+    <h2 class="reveal">Do texto da emenda <em>à conta na folha.</em></h2>
+    <p class="sec-lead reveal">Cada tema do curso termina em algo que você consegue aplicar: um cálculo, uma cláusula, um plano de adequação.</p>
+
+    <div class="topics reveal">
+      <div class="topic"><h4>A transição de 16/12/2026 a 16/12/2027</h4><p>O que vale em cada etapa: 42 horas semanais e, depois, as 40 horas definitivas.</p></div>
+      <div class="topic"><h4>As duas folgas semanais</h4><p>Compensação entre semanas, mês-calendário, média de folgas e o mínimo de uma por semana.</p></div>
+      <div class="topic"><h4>Impacto no DSR</h4><p>Como a mudança bate no mensalista, no horista e no comissionista.</p></div>
+      <div class="topic"><h4>Simulações de hora extra e comissão</h4><p>A conta feita passo a passo, cenário a cenário, com os reflexos.</p></div>
+      <div class="topic"><h4>Escala 12×36</h4><p>Como ela se encaixa na nova jornada.</p></div>
+      <div class="topic"><h4>Normas coletivas</h4><p>ACT e CCT: o que pode ser negociado e o que perde eficácia.</p></div>
+      <div class="topic"><h4>O superempregado</h4><p>Quem fica fora do controle de jornada e em que condições.</p></div>
+      <div class="topic"><h4>Plano de adequação</h4><p>Por onde a empresa começa para chegar preparada ao prazo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARA QUEM ================= -->
+<section>
+  <div class="wrap">
+    <p class="sec-label reveal">Para quem é</p>
+    <h2 class="reveal">De que lado da mesa <em>você estiver.</em></h2>
+    <p class="sec-lead reveal">A mesma norma, três usos diferentes. O curso trata dos três.</p>
+    <div class="who reveal">
+      <div><h4>Advogado do empregado</h4><p>Para pedir, calcular e fundamentar horas extras, DSR e reflexos sob a nova jornada.</p></div>
+      <div><h4>Advogado e consultor de empresas</h4><p>Para orientar a adequação de escalas, folha e instrumentos coletivos antes do prazo.</p></div>
+      <div><h4>Gestor, RH e DP</h4><p>Para entender o impacto no custo da folha e na negociação com o sindicato.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROFESSOR ================= -->
+<section class="alt">
+  <div class="wrap bio">
+    <img class="reveal" src="images/IMG-SESSAODOR3.png" alt="Dr. Rafael Carmezim Nassif sorrindo" loading="lazy">
+    <div class="reveal">
+      <p class="sec-label">Seu professor</p>
+      <h2>Rafael Carmezim Nassif</h2>
+      <p><strong>Advogado trabalhista com mais de 10 anos de atuação</strong>, professor de Direito do Trabalho e mestre em Direito.</p>
+      <p>Criador do CLT na Prática, onde transforma a legislação trabalhista em aulas diretas, com exemplos e cálculos que você usa no dia seguinte.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final" id="final">
+  <div class="wrap">
+    <div class="final-box reveal">
+      <p class="sec-label">Quem se organiza primeiro sai na frente</p>
+      <h2>A nova jornada <em>já tem data.</em></h2>
+      <p class="sec-lead" id="finalTxt">Faltam poucos dias para 16/12/2026.</p>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="cd">00</b><small>dias</small></div>
+        <div><b id="ch">00</b><small>horas</small></div>
+        <div><b id="cm">00</b><small>min</small></div>
+        <div><b id="cs">00</b><small>seg</small></div>
+      </div>
+      <a class="btn btn-gold" id="finalCta" data-go="escala" href="#cursos">
+        Quero o curso Fim da escala 6×1
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>CLT na Prática</strong> · Rafael Carmezim Nassif</p>
+    <p>Conteúdo de caráter informativo e educacional. As regras podem ser regulamentadas ou alteradas por legislação superveniente.</p>
+    <p><a href="/">cltnapraticaparaempresas.com.br</a></p>
+  </div>
+</footer>
+
+<!-- barra fixa (celular) -->
+<div class="sticky" id="sticky">
+  <a class="btn btn-gold" data-go="escala" href="#cursos">Quero o curso Fim da escala 6×1</a>
+</div>
+
+<script>
+(function () {
+  var C = window.CONFIG;
+
+  /* links dos botões */
+  document.querySelectorAll("[data-go]").forEach(function (a) {
+    var url = C[a.getAttribute("data-go")];
+    if (url) { a.href = url; }
+  });
+
+  /* contagem regressiva até o prazo */
+  var alvo = new Date(C.prazo).getTime();
+  var $ = function (id) { return document.getElementById(id); };
+  var pad = function (n) { return String(n).padStart(2, "0"); };
+  function tick() {
+    var d = alvo - Date.now();
+    if (d <= 0) {
+      $("barTxt").textContent = "já estão em vigor";
+      $("finalTxt").textContent = "As novas regras já valem desde 16/12/2026. Quanto antes a adequação, menor o passivo.";
+      $("count").style.display = "none";
+      return false;
+    }
+    var dias = Math.floor(d / 864e5), h = Math.floor(d % 864e5 / 36e5),
+        m = Math.floor(d % 36e5 / 6e4), s = Math.floor(d % 6e4 / 1e3);
+    $("barCount").textContent = dias + "d " + pad(h) + "h " + pad(m) + "min";
+    $("cd").textContent = pad(dias); $("ch").textContent = pad(h);
+    $("cm").textContent = pad(m); $("cs").textContent = pad(s);
+    return true;
+  }
+  if (tick()) { var t = setInterval(function () { if (!tick()) clearInterval(t); }, 1000); }
+
+  /* vídeo: se o arquivo não existir, mostra o cartão de apresentação */
+  var v = document.querySelector("#phone video"), src = v && v.querySelector("source");
+  if (src) { src.addEventListener("error", function () { $("phone").classList.add("no-video"); }); }
+
+  /* revelar ao rolar */
+  var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: .1 }) : null;
+  document.querySelectorAll(".reveal").forEach(function (el) { io ? io.observe(el) : el.classList.add("in"); });
+
+  /* barra fixa: aparece depois do botão do topo, some no CTA final */
+  var st = $("sticky"), hero = $("heroCta"), fin = $("finalCta"), vis = { h: true, f: false };
+  function upd() { st.classList.toggle("on", !vis.h && !vis.f); }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) { vis.h = e[0].isIntersecting; upd(); }).observe(hero);
+    new IntersectionObserver(function (e) { vis.f = e[0].isIntersecting; upd(); }).observe(fin);
+  }
+})();
+</script>
+</body>
+</html>
