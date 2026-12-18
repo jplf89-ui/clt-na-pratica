@@ -348,31 +348,6 @@ footer a { color: var(--gold-lt); text-decoration: none; }
   </div>
 </div>
 
-<!-- ================= VÍDEO ================= -->
-<section class="alt" id="video">
-  <div class="wrap video-grid">
-    <div class="phone reveal" id="phone">
-      <video controls playsinline preload="metadata" poster="images/img-herobanner.png">
-        <source src="videos/fim-da-escala-6x1.mp4" type="video/mp4">
-      </video>
-      <div class="ph">
-        <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-        <p>Vídeo de apresentação</p>
-      </div>
-    </div>
-    <div class="reveal">
-      <p class="sec-label">Assista antes de decidir</p>
-      <h2>O impacto que muda a escala <em>da sua empresa</em> ou do seu cliente.</h2>
-      <ul class="points">
-        <li>Em 16/12/2026 a jornada cai para 42h e as duas folgas semanais passam a valer.</li>
-        <li>Folgas podem ser compensadas entre semanas, mas só com previsão em acordo ou convenção coletiva.</li>
-        <li>Mensalista, horista e comissionista sentem a mudança de formas diferentes.</li>
-      </ul>
-      <a class="btn btn-gold" data-go="escala" href="#oferta">Quero o curso completo</a>
-    </div>
-  </div>
-</section>
-
 <!-- ================= O CURSO ================= -->
 <section id="oferta">
   <div class="wrap">
@@ -520,10 +495,6 @@ footer a { color: var(--gold-lt); text-decoration: none; }
     return true;
   }
   if (tick()) { var t = setInterval(function () { if (!tick()) clearInterval(t); }, 1000); }
-
-  /* vídeo: se o arquivo não existir, mostra o cartão de apresentação */
-  var v = document.querySelector("#phone video"), src = v && v.querySelector("source");
-  if (src) { src.addEventListener("error", function () { $("phone").classList.add("no-video"); }); }
 
   /* revelar ao rolar */
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
