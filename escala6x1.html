@@ -292,7 +292,7 @@ footer a { color: var(--gold-lt); text-decoration: none; }
 <body>
 
 <div class="bar" id="bar">
-  Novas regras da jornada valem a partir de <strong>16/12</strong> · <span id="barTxt">faltam <strong id="barCount">--</strong></span>
+  As novas regras da jornada <strong>já valem desde 16/12</strong> · <span id="barTxt">adeque sua empresa agora</span>
 </div>
 
 <header class="top">
@@ -404,7 +404,7 @@ footer a { color: var(--gold-lt); text-decoration: none; }
       <div class="topic"><h4>As 42 horas e a distribuição da jornada</h4><p>Como a jornada se reorganiza na transição e se acordo individual basta ou só CCT e ACT.</p></div>
       <div class="topic"><h4>Divisores do salário-hora</h4><p>210 e 200 em cada fase e o que vale quando a norma coletiva é mais favorável.</p></div>
       <div class="topic"><h4>As duas folgas e o DSR</h4><p>Folgas não consecutivas, compensação entre semanas, média no mês-calendário e trabalho em domingos e feriados.</p></div>
-      <div class="topic"><h4>Impacto na remuneração</h4><p>DSR sobre comissões, custo da hora extra e o efeito da falta sobre um ou dois DSRs.</p></div>
+      <div class="topic"><h4>Impacto na remuneração</h4><p>DSR sobre comissões, custo da hora extra e a perda do DSR por falta, conforme a regra validada pelo STF.</p></div>
       <div class="topic"><h4>Regime 12×36</h4><p>Como fica na nova regra, nos termos de convenção ou acordo coletivo.</p></div>
       <div class="topic"><h4>Normas coletivas</h4><p>A perda de eficácia das cláusulas incompatíveis e o prazo de adaptação para renegociar.</p></div>
       <div class="topic"><h4>O superempregado</h4><p>Quem fica fora do controle de jornada e o que continua valendo para ele.</p></div>
@@ -445,9 +445,9 @@ footer a { color: var(--gold-lt); text-decoration: none; }
   <div class="wrap">
     <div class="final-box reveal">
       <p class="sec-label">Quem se organiza primeiro sai na frente</p>
-      <h2>A nova jornada <em>já tem data.</em></h2>
-      <p class="sec-lead" id="finalTxt">Faltam poucos dias para 16/12/2026.</p>
-      <div class="count" id="count" aria-live="off">
+      <h2>A nova jornada <em>já está valendo.</em></h2>
+      <p class="sec-lead" id="finalTxt">As novas regras valem desde 16/12/2026. Quanto antes a adequação, menor o passivo.</p>
+      <div class="count" id="count" style="display:none" aria-live="off">
         <div><b id="cd">00</b><small>dias</small></div>
         <div><b id="ch">00</b><small>horas</small></div>
         <div><b id="cm">00</b><small>min</small></div>
@@ -490,10 +490,10 @@ footer a { color: var(--gold-lt); text-decoration: none; }
   var $ = function (id) { return document.getElementById(id); };
   var pad = function (n) { return String(n).padStart(2, "0"); };
   function tick() {
-    var d = alvo - Date.now();
+    var d = 0;
     if (d <= 0) {
-      $("barTxt").textContent = "já estão em vigor";
-      $("finalTxt").textContent = "As novas regras já valem desde 16/12/2026. Quanto antes a adequação, menor o passivo.";
+      
+      
       $("count").style.display = "none";
       return false;
     }
