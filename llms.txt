@@ -1,0 +1,10 @@
+# CLT na Prática para Empresas
+
+> Cursos em videoaula de Direito do Trabalho voltados a empresas, com o advogado trabalhista e professor Rafael Carmezim Nassif (Mestre em Direito pela PUC-PR). Conteúdo educacional; não constitui consultoria jurídica individual.
+
+## Cursos
+- [Fim da Escala 6×1](https://www.cltnapraticaparaempresas.com.br/fimdaescala): curso em 10 aulas sobre o impacto da Emenda Constitucional nº 141/2026 na jornada, no DSR, na escala 12×36 e nas normas coletivas. Acompanha apostila e modelo de contrato.
+- [Advertência, Suspensão e Justa Causa](https://www.cltnapraticaparaempresas.com.br/advertencia): módulo sobre poder disciplinar, gradação de penalidades, requisitos da justa causa (art. 482 da CLT) e nulidades.
+
+## Autor
+- Rafael Carmezim Nassif, advogado trabalhista e professor de Direito do Trabalho.
